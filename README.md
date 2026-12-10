@@ -236,6 +236,8 @@ Contributions are welcome! For major changes, please open an issue first.
 - 📖 **CommonMark docs:** [commonmark.thephpleague.com](https://commonmark.thephpleague.com/)
 - 🏗️ **Nette Framework:** [nette.org](https://nette.org)
 
+[![GitHub stars](https://img.shields.io/github/stars/nks-hub/nette-markdown?style=social)](https://github.com/nks-hub/nette-markdown/stargazers)
+
 ## License
 
 MIT License — see [LICENSE](LICENSE) for details.
