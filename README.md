@@ -236,11 +236,13 @@ Contributions are welcome! For major changes, please open an issue first.
 - 📖 **CommonMark docs:** [commonmark.thephpleague.com](https://commonmark.thephpleague.com/)
 - 🏗️ **Nette Framework:** [nette.org](https://nette.org)
 
-[![GitHub stars](https://img.shields.io/github/stars/nks-hub/nette-markdown?style=social)](https://github.com/nks-hub/nette-markdown/stargazers)
-
 ## License
 
 MIT License — see [LICENSE](LICENSE) for details.
+
+## Star history
+
+[![Star History Chart](https://api.star-history.com/svg?repos=nks-hub/nette-markdown&type=Date)](https://www.star-history.com/#nks-hub/nette-markdown&Date)
 
 ---
 
