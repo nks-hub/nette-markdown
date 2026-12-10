@@ -242,7 +242,7 @@ MIT License — see [LICENSE](LICENSE) for details.
 
 ## Star history
 
-[![Star History Chart](https://api.star-history.com/svg?repos=nks-hub/nette-markdown&type=Date)](https://www.star-history.com/#nks-hub/nette-markdown&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=nks-hub/nette-markdown&type=Date)](https://www.star-history.com/?repos=nks-hub%2Fnette-markdown&type=date)
 
 ---
 
